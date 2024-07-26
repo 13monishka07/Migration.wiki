@@ -1,3 +1,4 @@
+## Data Migration
 Imagine you have a bunch of data stored in one database, let's called it the old house. but now you want to move all that data to a new database which we'll call the new house(AWS).
 
 well AWS DMS is like your moving service it helps to pack up all your stuff from the old house and safely transport it into the new house without breaking anything. 
@@ -33,4 +34,13 @@ so we **will be going with the cold migration** because when hot migration is in
 ### why migration is important?
 <img width="556" alt="image" src="https://github.com/user-attachments/assets/acc999fe-2a73-4a17-a308-8a67533ba1e3">
 <img width="558" alt="image" src="https://github.com/user-attachments/assets/913119f4-66ba-427c-867e-9ed867817a1f">
+<img width="756" alt="image" src="https://github.com/user-attachments/assets/4a4754d7-f32c-4aa6-a373-19a53dcf060c">
+
+
+
+***
+
+
+## What is the process of Migration in AWS?
+
 
