@@ -10,7 +10,11 @@ AWS DMS support a bunch of different types of database like oracle, SQL Server, 
 AWS DMS is like a reliable moving service that helps you to migrate your data from  an old database to a new database in AWS, it takes care of all the heavy lifting, ensure that the data stays up to the date and keeps you informed along the way, it's like moving your belongings to a better and more modern house without any issue.
 
 
+
+
 ***
+
+
 
 
 ## What is cloud Migration?
@@ -38,9 +42,23 @@ so we **will be going with the cold migration** because when hot migration is in
 
 
 
+
+
 ***
 
 
+
+
 ## What is the process of Migration in AWS?
+<img width="844" alt="image" src="https://github.com/user-attachments/assets/3a7fd130-64d9-4345-b255-b131d8db2f30">
+
+let's Discuss 
+### what is Migration Preparation and Business Planning?
+before shifting our entire infrastructure  and our application on the cloud, we have to discuss and come to the conclusion what services we have to move in order to make this migration useful to us. else there might be a application which are not compatible with the cloud, there might be strategies which may not be in the favor of your business.
+
+so you have to discuss all of these things before migrating and you have draw a business plan for that.
+
+business plan contain what to move and services to run, which will be beneficial for our business.
+
 
 
