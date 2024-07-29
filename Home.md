@@ -60,5 +60,8 @@ so you have to discuss all of these things before migrating and you have draw a 
 
 business plan contain what to move and services to run, which will be beneficial for our business.
 
+In the first step we will be design deciding that what are the things to migrate will that be beneficial for my business organization or not.
+In the second step I will decide that what strategy should i use if I have decided that these resources are to be migrated are they compatible or not
+
 
 
